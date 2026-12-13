@@ -1,0 +1,6 @@
+{
+  "name": "GlyphPulse",
+  "description": "Animated ASCII live wallpaper and GIF studio with procedural generators, photo-to-ASCII animation, and local presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

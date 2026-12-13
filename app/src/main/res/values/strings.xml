@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GlyphPulse</string>
+    <string name="wallpaper_service_label">GlyphPulse ASCII</string>
+    <string name="wallpaper_service_description">Real-time animated ASCII procedural art and photo-to-ASCII live wallpaper with touch-reactive phosphor ripples.</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_photo">Photo</string>
+    <string name="nav_presets">Presets</string>
+
+    <!-- Actions -->
+    <string name="action_set_wallpaper">Set Wallpaper</string>
+    <string name="action_export_gif">Export GIF</string>
+    <string name="action_save_preset">Save Preset</string>
+    <string name="action_fullscreen_preview">Fullscreen preview</string>
+    <string name="action_exit_fullscreen">Exit fullscreen preview</string>
+    <string name="action_pick_photo">Pick Photo</string>
+    <string name="action_share_gif">Share GIF</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_load">Load</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_done">Done</string>
+
+    <!-- Studio Tabs -->
+    <string name="tab_scene">Scene</string>
+    <string name="tab_glyphs">Glyphs</string>
+    <string name="tab_palette">Palette</string>
+    <string name="tab_motion">Motion</string>
+    <string name="tab_fx">FX</string>
+
+    <!-- Labels & Dialogs -->
+    <string name="studio_header_subtitle">ASCII LIVE ENGINE</string>
+    <string name="photo_studio_title">Photo-to-ASCII</string>
+    <string name="photo_studio_subtitle">IMPORT OR SELECT SUBJECT</string>
+    <string name="presets_vault_title">Presets Vault</string>
+    <string name="presets_vault_subtitle">LOCAL DEVICE LIBRARY</string>
+    <string name="dialog_save_preset_title">Save Preset</string>
+    <string name="dialog_save_preset_hint">Preset name (e.g. Neon Rain)</string>
+    <string name="dialog_delete_preset_title">Delete preset?</string>
+    <string name="dialog_delete_preset_body">Remove \"%1$s\" from your local presets vault?</string>
+    <string name="export_sheet_title">Export Animated GIF</string>
+    <string name="export_sheet_subtitle">Renders a seamless phosphor-quantized loop directly to your gallery.</string>
+    <string name="export_progress_label">Encoding frame %1$d of %2$d</string>
+    <string name="export_success_message">Saved %1$s to Pictures/GlyphPulse</string>
+    <string name="wallpaper_applied_toast">Wallpaper config synced — confirm in Android preview.</string>
+    <string name="wallpaper_unsupported_toast">Live wallpaper picker is unavailable on this device.</string>
+    <string name="preset_saved_toast">Saved preset \"%1$s\"</string>
+    <string name="preset_loaded_toast">Loaded \"%1$s\"</string>
+    <string name="preset_deleted_toast">Deleted \"%1$s\"</string>
+    <string name="empty_presets_title">No presets in this filter</string>
+    <string name="empty_presets_hint">Craft an animation in Studio or Photo mode and tap Save to store it locally.</string>
+</resources>
